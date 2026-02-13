@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mix Brands | El Arte de la Ejecución Comercial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Plus+Jakarta+Sans:wght@200;400;600;800&display=swap');
+
+        :root {
+            --primary: #f43f5e;
+            --accent: #fb7185;
+            --bg: #050505;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg);
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .font-title {
+            font-family: 'Syncopate', sans-serif;
+            letter-spacing: -0.05em;
+        }
+
+        .text-glow {
+            text-shadow: 0 0 20px rgba(244, 63, 94, 0.5);
+        }
+
+        .hero-video-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.4;
+            z-index: -1;
+        }
+
+        .gradient-overlay {
+            background: linear-gradient(0deg, var(--bg) 0%, rgba(5,5,5,0.7) 50%, rgba(5,5,5,0.4) 100%);
+        }
+
+        .sexy-card {
+            background: linear-gradient(145deg, rgba(255,255,255,0.03) 0%, rgba(255,255,255,0.01) 100%);
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .sexy-card:hover {
+            border-color: var(--primary);
+            background: rgba(244, 63, 94, 0.03);
+            transform: translateY(-10px) scale(1.02);
+        }
+
+        .btn-premium {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .btn-premium::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .btn-premium:hover::before {
+            left: 100%;
+        }
+
+        .can-presentation {
+            perspective: 1000px;
+        }
+
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        .reveal-text {
+            background: linear-gradient(to right, #fff 50%, #444 50%);
+            background-size: 200% 100%;
+            background-position-x: 100%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            transition: background-position-x 0.8s ease;
+        }
+
+        section:hover .reveal-text {
+            background-position-x: 0%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación Minimalista -->
+    <nav class="fixed w-full z-50 px-8 py-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="font-title font-bold text-xl tracking-widest">
+                MIX <span class="text-rose-600">BRANDS</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-12 text-[10px] font-bold uppercase tracking-[0.3em] text-gray-400">
+                <a href="#manifiesto" class="hover:text-rose-600 transition">Manifiesto</a>
+                <a href="#h2o" class="hover:text-rose-600 transition">La Obsesión</a>
+                <a href="#canales" class="hover:text-rose-600 transition">El Mercado</a>
+                <a href="#contacto" class="text-white border-b-2 border-rose-600 pb-1">Hablemos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero: El Gancho Visual -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="hero-video-bg bg-[url('https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&q=80&w=2000')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 gradient-overlay"></div>
+        
+        <div class="relative z-10 text-center px-6">
+            <span class="block text-rose-500 font-bold tracking-[0.5em] mb-4 text-xs animate-pulse">NO SOMOS DISTRIBUIDORES, SOMOS EJECUTORES</span>
+            <h1 class="font-title text-5xl md:text-8xl font-bold mb-8 leading-tight">
+                DONDE LAS MARCAS <br><span class="text-glow">COBRAN VIDA.</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-12 font-light leading-relaxed">
+                El mundo está lleno de productos extraordinarios que nadie ve. <br>
+                <span class="text-white font-semibold italic">Nosotros los sacamos de la sombra y los ponemos en tus manos.</span>
+            </p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                <a href="#contacto" class="btn-premium px-10 py-5 bg-rose-600 text-white font-bold rounded-full tracking-widest text-xs uppercase shadow-2xl shadow-rose-600/40">
+                    Únete a la Revolución
+                </a>
+                <a href="#h2o" class="group flex items-center space-x-3 text-xs font-bold tracking-widest uppercase">
+                    <span>Ver H2O Power</span>
+                    <i class="fas fa-arrow-right text-rose-600 group-hover:translate-x-2 transition"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- El Manifiesto: Romántico y Crudo -->
+    <section id="manifiesto" class="py-32 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-20 items-center">
+                <div>
+                    <span class="text-rose-600 font-bold text-xs tracking-widest mb-6 block">NUESTRA VERDAD</span>
+                    <h2 class="font-title text-3xl md:text-4xl font-bold mb-8 leading-snug">
+                        LAS BUENAS MARCAS <br>NO FRACASAN POR <br><span class="text-rose-600 italic">CALIDAD.</span>
+                    </h2>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-6 font-light">
+                        Fracasan por falta de amor en el anaquel. Fracasan porque nadie las entiende en el punto de venta.
+                    </p>
+                    <p class="text-white text-lg leading-relaxed font-semibold italic">
+                        Mix Brands es el puente entre lo que eres y lo que el mundo necesita ver. No abrimos puertas con catálogos, entramos con el corazón en la operación.
+                    </p>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&q=80&w=800" class="rounded-[2rem] grayscale hover:grayscale-0 transition duration-1000 shadow-2xl border border-white/5" alt="Punto de venta">
+                    <div class="absolute -bottom-10 -left-10 bg-rose-600 p-8 rounded-2xl shadow-2xl hidden md:block">
+                        <span class="font-title text-4xl font-bold block">100%</span>
+                        <span class="text-[10px] font-bold tracking-widest uppercase">Ejecución Real</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- La Estrella: H2O Power (Seducción Visual) -->
+    <section id="h2o" class="py-32 bg-zinc-950 overflow-hidden relative">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-rose-600/5 blur-[120px] rounded-full"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col items-center mb-24">
+                <span class="section-tag">EL OBJETO DEL DESEO</span>
+                <h2 class="font-title text-4xl md:text-6xl font-bold text-center">H2O POWER</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12 items-center">
+                <div class="space-y-12 text-right">
+                    <div class="sexy-card p-6 rounded-2xl">
+                        <h4 class="font-title text-rose-600 text-lg mb-2">CAFEÍNA NATURAL</h4>
+                        <p class="text-gray-500 text-sm">Energía pura de origen orgánico. Sin crashes, sin temblores.</p>
+                    </div>
+                    <div class="sexy-card p-6 rounded-2xl">
+                        <h4 class="font-title text-rose-600 text-lg mb-2">PUREZA TOTAL</h4>
+                        <p class="text-gray-500 text-sm">0% Azúcar. 0% Taurina. Solo lo que tu cuerpo exige para ganar.</p>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center can-presentation">
+                    <div class="floating relative w-64 h-[450px] bg-gradient-to-t from-blue-900 via-blue-600 to-sky-400 rounded-3xl shadow-[0_0_100px_rgba(37,99,235,0.3)] flex flex-col items-center justify-between py-12 px-6 border border-white/20">
+                        <div class="text-[10px] font-bold tracking-[0.5em] text-white/50 uppercase">Intelligent Energy</div>
+                        <div class="font-title text-5xl font-black text-center text-white drop-shadow-lg">H2O<br><span class="text-2xl opacity-80">POWER</span></div>
+                        <div class="w-full h-px bg-white/20"></div>
+                        <div class="text-[9px] font-bold text-white/70 uppercase tracking-widest space-y-2">
+                            <p>Premium Functional Drink</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-12 text-left">
+                    <div class="sexy-card p-6 rounded-2xl">
+                        <h4 class="font-title text-rose-600 text-lg mb-2">COMPLEJO B</h4>
+                        <p class="text-gray-400 text-sm">Recuperación celular y enfoque cognitivo en cada sorbo.</p>
+                    </div>
+                    <div class="sexy-card p-6 rounded-2xl">
+                        <h4 class="font-title text-rose-600 text-lg mb-2">ANTIOXIDANTES</h4>
+                        <p class="text-gray-400 text-sm">Diseñada para quienes juegan a largo plazo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- La Promesa: Sexy y Comercial -->
+    <section class="py-32 border-t border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div class="p-12 sexy-card rounded-[3rem] relative overflow-hidden group">
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-rose-600/10 rounded-full blur-3xl group-hover:bg-rose-600/20 transition"></div>
+                    <h3 class="font-title text-2xl font-bold mb-6 text-rose-600">A LAS MARCAS</h3>
+                    <p class="text-2xl md:text-3xl font-light leading-snug">
+                        "No solo vamos a colocar tu producto. Vamos a <span class="italic font-bold text-white">hacerlo vivir</span> en el mercado."
+                    </p>
+                </div>
+                <div class="p-12 sexy-card rounded-[3rem] relative overflow-hidden group">
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-white/5 rounded-full blur-3xl group-hover:bg-white/10 transition"></div>
+                    <h3 class="font-title text-2xl font-bold mb-6 text-gray-400">AL CANAL</h3>
+                    <p class="text-2xl md:text-3xl font-light leading-snug">
+                        "No vendemos marcas. Traemos productos que <span class="italic font-bold text-rose-600">sí funcionan</span> en tu negocio."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action: Seducción Final -->
+    <section id="contacto" class="relative py-40 overflow-hidden bg-[url('https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&q=80&w=2000')] bg-fixed bg-cover">
+        <div class="absolute inset-0 bg-black/90"></div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h2 class="font-title text-4xl md:text-7xl font-bold mb-12">¿LISTO PARA <br><span class="text-rose-600 italic">PISAR A FONDO?</span></h2>
+            <div class="max-w-xl mx-auto glass-card p-10 rounded-3xl border border-white/10">
+                <p class="text-gray-400 mb-8 uppercase tracking-widest text-xs font-bold">Inicia una conversación de crecimiento</p>
+                <form class="space-y-4" onsubmit="event.preventDefault();">
+                    <input type="text" placeholder="¿Quién eres?" class="w-full bg-white/5 border-b border-white/20 p-4 outline-none focus:border-rose-600 transition text-center text-lg">
+                    <input type="email" placeholder="Tu Email para el éxito" class="w-full bg-white/5 border-b border-white/20 p-4 outline-none focus:border-rose-600 transition text-center text-lg">
+                    <button class="mt-8 w-full btn-premium bg-rose-600 py-5 rounded-full font-bold uppercase tracking-[0.2em] text-xs">
+                        Hagamos que suceda
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Sexy -->
+    <footer class="py-20 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-8 md:space-y-0 text-[10px] font-bold tracking-[0.4em] text-gray-600 uppercase">
+            <div class="flex items-center space-x-12">
+                <a href="#" class="hover:text-rose-600">Instagram</a>
+                <a href="#" class="hover:text-rose-600">LinkedIn</a>
+            </div>
+            <div class="font-title text-white text-lg tracking-normal">MIX BRANDS</div>
+            <div>©2024 Ejecución de Mercado México</div>
+        </div>
+    </footer>
+
+</body>
+</html>
